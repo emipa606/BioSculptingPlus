@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BiosculpterPod.comps.CompBiosculpterPod_AgeIncreaseCycle.label>vieillissement</BiosculpterPod.comps.CompBiosculpterPod_AgeIncreaseCycle.label>
+  <BiosculpterPod.comps.CompBiosculpterPod_AgeIncreaseCycle.description>Accélérer le vieillissement de l'occupant.</BiosculpterPod.comps.CompBiosculpterPod_AgeIncreaseCycle.description>
+  <BiosculpterPod.comps.CompBiosculpterPod_BeautyCycle.label>beauté</BiosculpterPod.comps.CompBiosculpterPod_BeautyCycle.label>
+  <BiosculpterPod.comps.CompBiosculpterPod_BeautyCycle.description>Remodeler les tissus de l'occupant pour le rendre plus séduisant.</BiosculpterPod.comps.CompBiosculpterPod_BeautyCycle.description>
+  <BiosculpterPod.comps.CompBiosculpterPod_ImmunityCycle.label>immunité</BiosculpterPod.comps.CompBiosculpterPod_ImmunityCycle.label>
+  <BiosculpterPod.comps.CompBiosculpterPod_ImmunityCycle.description>Améliorer le système immunitaire de l'occupant.</BiosculpterPod.comps.CompBiosculpterPod_ImmunityCycle.description>
+  <BiosculpterPod.comps.CompBiosculpterPod_ToughCycle.label>robustesse</BiosculpterPod.comps.CompBiosculpterPod_ToughCycle.label>
+  <BiosculpterPod.comps.CompBiosculpterPod_ToughCycle.description>Renforcer les tissus musculaires de l'occupant.</BiosculpterPod.comps.CompBiosculpterPod_ToughCycle.description>
+  <BiosculpterPod.comps.CompBiosculpterPod_VoiceCycle.label>voix</BiosculpterPod.comps.CompBiosculpterPod_VoiceCycle.label>
+  <BiosculpterPod.comps.CompBiosculpterPod_VoiceCycle.description>Réparer les cordes vocales abîmées.</BiosculpterPod.comps.CompBiosculpterPod_VoiceCycle.description>
+</LanguageData>
