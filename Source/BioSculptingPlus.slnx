@@ -6,4 +6,17 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="BioSculptingPlus/BioSculptingPlus.csproj" />
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/BiosculptingPlusEnglish.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/BiosculpterCycle_Aging.xml" />
+    <File Path="../1.7/Patches/BiosculpterCycle_Beauty.xml" />
+    <File Path="../1.7/Patches/BiosculpterCycle_Immunity.xml" />
+    <File Path="../1.7/Patches/BiosculpterCycle_Tough.xml" />
+    <File Path="../1.7/Patches/BiosculpterCycle_Voice.xml" />
+  </Folder>
 </Solution>

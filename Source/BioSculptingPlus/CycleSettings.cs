@@ -7,13 +7,13 @@ namespace BioSculptingPlus;
 public class CycleSettings(string label, bool enabled = true, float duration = 1f)
 {
     protected readonly string Label = label;
-    private float? checkDuration;
-
-    private bool? checkEnabled;
 
     public float Duration = duration;
 
     public bool Enabled = enabled;
+    private float? checkDuration;
+
+    private bool? checkEnabled;
 
     public void ScribeValues(string label, bool enabled = true, float duration = 1f)
     {

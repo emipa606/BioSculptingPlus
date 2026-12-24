@@ -91,39 +91,24 @@ public class BioSculptingPlusSettings : ModSettings
     {
         var biosculpterCompPropertiesAs =
             getBiosculpterCompPropertiesAs<CompBiosculpterPod_BeautyCycle, CompProperties_BiosculpterPod_BeautyCycle>();
-        if (biosculpterCompPropertiesAs != null)
-        {
-            biosculpterCompPropertiesAs.durationDays = BeautyCycleSettings.Duration;
-        }
+        biosculpterCompPropertiesAs?.durationDays = BeautyCycleSettings.Duration;
 
         var biosculpterCompPropertiesAs2 =
             getBiosculpterCompPropertiesAs<CompBiosculpterPod_AgeIncreaseCycle,
                 CompProperties_BiosculpterPod_AgeIncreaseCycle>();
-        if (biosculpterCompPropertiesAs2 != null)
-        {
-            biosculpterCompPropertiesAs2.durationDays = AgeIncreaseCycleSettings.Duration;
-        }
+        biosculpterCompPropertiesAs2?.durationDays = AgeIncreaseCycleSettings.Duration;
 
         var biosculpterCompPropertiesAs3 =
             getBiosculpterCompPropertiesAs<CompBiosculpterPod_VoiceCycle, CompProperties_BiosculpterPod_VoiceCycle>();
-        if (biosculpterCompPropertiesAs3 != null)
-        {
-            biosculpterCompPropertiesAs3.durationDays = VoiceCycleSettings.Duration;
-        }
+        biosculpterCompPropertiesAs3?.durationDays = VoiceCycleSettings.Duration;
 
         var biosculpterCompPropertiesAs4 =
             getBiosculpterCompPropertiesAs<CompBiosculpterPod_ToughCycle, CompProperties_BiosculpterPod_ToughCycle>();
-        if (biosculpterCompPropertiesAs4 != null)
-        {
-            biosculpterCompPropertiesAs4.durationDays = ToughCycleSettings.Duration;
-        }
+        biosculpterCompPropertiesAs4?.durationDays = ToughCycleSettings.Duration;
 
         var biosculpterCompPropertiesAs5 =
             getBiosculpterCompPropertiesAs<CompBiosculpterPod_ImmunityCycle,
                 CompProperties_BiosculpterPod_ImmunityCycle>();
-        if (biosculpterCompPropertiesAs5 != null)
-        {
-            biosculpterCompPropertiesAs5.durationDays = ImmunityCycleSettings.Duration;
-        }
+        biosculpterCompPropertiesAs5?.durationDays = ImmunityCycleSettings.Duration;
     }
 }

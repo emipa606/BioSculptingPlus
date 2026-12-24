@@ -7,8 +7,8 @@ namespace BioSculptingPlus;
 public class CycleSettingsAgeIncrease(string label, float potency = 1f, bool enabled = true, float duration = 1f)
     : CycleSettings(label, enabled, duration)
 {
-    private float? checkTimeIncrease;
     public float TimeIncrease = potency;
+    private float? checkTimeIncrease;
 
     public void ScribeValues(string label, float potency = 1f, bool enabled = true, float duration = 1f)
     {
